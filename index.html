@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Notas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>📚 Calculadora de Notas</h1>
+
+        <div class="subject-input">
+            <input type="text" id="subjectName" placeholder="Nombre de la materia">
+            <button class="btn-primary" onclick="addSubject()">➕ Agregar Materia</button>
+        </div>
+
+        <div class="subjects-list" id="subjectsList"></div>
+
+        <div id="finalResults"></div>
+
+        <button class="btn-clear" onclick="clearAll()" style="display: none;" id="clearBtn">🗑️ Limpiar Todo</button>
+    </div>
+</body>
+
+</html>
